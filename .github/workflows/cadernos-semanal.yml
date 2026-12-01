@@ -2,9 +2,9 @@ name: Cadernos técnicos SINAPI (semanal)
 
 # A Caixa atualiza os cadernos técnicos de tempos em tempos (normalmente junto com as bases que
 # trazem composições novas). O robô confere toda segunda e também roda quando chamado manualmente.
+# Desde 01/12/2026 a Caixa responde 403 aos servidores do GitHub: o robô roda no PC do Milton
+# (scripts/rodar-local.ps1, tarefa "Milton - Cadernos local"). Este workflow ficou só para rodar à mão.
 on:
-  schedule:
-    - cron: "0 10 * * 1"   # segunda-feira às 07:00 (horário de Brasília)
   workflow_dispatch:
     inputs:
       reprocessar:
