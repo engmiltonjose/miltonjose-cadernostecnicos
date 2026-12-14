@@ -153,12 +153,12 @@
    "processado_em": "2026-11-21T01:07:07+00:00"
   },
   "SINAPI-CT-CAIXAS-ENTERRADAS.pdf": {
-   "tamanho": 3245555,
-   "modificado": "Fri, 09 May 2025 20:39:12 GMT",
-   "etag": "\"{AA3D8B34-250E-4650-A8A2-DB7AA7977DCA},7pub\"",
-   "sha1": "589267dbd113a47aef702131dd3902edde606923",
+   "tamanho": 4964666,
+   "modificado": "Fri, 11 Dec 2026 13:14:09 GMT",
+   "etag": "\"{16CB03CC-E575-4B68-BD33-2AB1CBCEB31A},3pub\"",
+   "sha1": "b9dffbf3e26a07864b2f8abc52592a5eafbec00f",
    "url": "https://www.caixa.gov.br/Downloads/sinapi-cadernos-tecnicos/SINAPI-CT-CAIXAS-ENTERRADAS.pdf",
-   "processado_em": "2026-11-21T01:07:32+00:00"
+   "processado_em": "2026-12-14T15:31:06+00:00"
   },
   "SINAPI-CT-CANALETAS-GRELHAS-E-CAIXAS-COM-GRELHA-PARA-DRENAGEM.pdf": {
    "tamanho": 3276762,
@@ -406,7 +406,7 @@
    "etag": "\"{55359555-8AE1-4B0A-87CD-6C88B54E9A3A},4pub\"",
    "sha1": "e70ef142fd093679ddd5f1b49edfa6a8f4732828",
    "url": "https://www.caixa.gov.br/Downloads/sinapi-cadernos-tecnicos/SINAPI-CT-ESTACAS-BROCA-STRAUSS-E-ESCAVADA-COM-FLUIDO-ESTABILIZANTE.pdf",
-   "processado_em": "2026-11-21T01:18:17+00:00"
+   "processado_em": "2026-12-14T15:31:17+00:00"
   },
   "SINAPI-CT-ESTACAS-EM-HELICE-CONTINUA.pdf": {
    "tamanho": 1223829,
@@ -422,7 +422,7 @@
    "etag": "\"{6D2B83D6-78FA-4C4F-ABB2-46E5E093A19A},5pub\"",
    "sha1": "bf433153eece0184e70a6cfad5f265add0ff5873",
    "url": "https://www.caixa.gov.br/Downloads/sinapi-cadernos-tecnicos/SINAPI-CT-ESTACAS-ESCAVADAS-SEM-FLUIDO-ESTABILIZANTE.pdf",
-   "processado_em": "2026-11-21T01:18:44+00:00"
+   "processado_em": "2026-12-14T15:31:36+00:00"
   },
   "SINAPI-CT-ESTACAS-METALICAS.pdf": {
    "tamanho": 395871,
@@ -441,12 +441,12 @@
    "processado_em": "2026-11-21T01:18:58+00:00"
   },
   "SINAPI-CT-ESTACAS-RAIZ.pdf": {
-   "tamanho": 631202,
-   "modificado": "Wed, 12 Nov 2025 14:01:22 GMT",
-   "etag": "\"{1AA26A43-053A-4AD1-8845-7A5DB150439A},3pub\"",
-   "sha1": "4ac0bde7826c13449cdf5b5e64e418ed7291f0ef",
+   "tamanho": 497402,
+   "modificado": "Fri, 11 Dec 2026 13:15:21 GMT",
+   "etag": "\"{A44EA77D-28DE-44C1-AA48-99373A3299CA},3pub\"",
+   "sha1": "0d14a4bb3ce867c7c6243e09bc505ebdfeb9d1bb",
    "url": "https://www.caixa.gov.br/Downloads/sinapi-cadernos-tecnicos/SINAPI-CT-ESTACAS-RAIZ.pdf",
-   "processado_em": "2026-11-21T01:19:03+00:00"
+   "processado_em": "2026-12-14T15:31:43+00:00"
   },
   "SINAPI-CT-ESTRUTURA-E-TRAMA-PARA-COBERTURA.pdf": {
    "tamanho": 8539336,
@@ -753,12 +753,12 @@
    "processado_em": "2026-11-21T01:33:49+00:00"
   },
   "SINAPI-CT-INSTALACOES-PREDIAIS-DE-AGUA-QUENTE-EM-CPVC.pdf": {
-   "tamanho": 6665650,
-   "modificado": "Fri, 09 May 2025 20:41:02 GMT",
-   "etag": "\"{BF1FFE9D-03A3-4C79-B44F-763AB861F40E},6pub\"",
-   "sha1": "a9025f368d675f85d047c3b104966167ff77590c",
+   "tamanho": 8660344,
+   "modificado": "Fri, 11 Dec 2026 13:16:14 GMT",
+   "etag": "\"{325E7804-05E0-4618-868C-E5F9E161A976},3pub\"",
+   "sha1": "21ab2c5e53178563c48d2ad6053903ba00f6dc8a",
    "url": "https://www.caixa.gov.br/Downloads/sinapi-cadernos-tecnicos/SINAPI-CT-INSTALACOES-PREDIAIS-DE-AGUA-QUENTE-EM-CPVC.pdf",
-   "processado_em": "2026-11-21T01:34:27+00:00"
+   "processado_em": "2026-12-14T15:32:34+00:00"
   },
   "SINAPI-CT-INSTALACOES-PREDIAIS-DE-AGUAS-PLUVIAIS-TUBOS-CONEXOES-CAIXAS-E-RALOS.pdf": {
    "tamanho": 4429867,
@@ -945,12 +945,12 @@
    "processado_em": "2026-11-21T01:39:24+00:00"
   },
   "SINAPI-CT-PASSEIOS-DE-CONCRETO.pdf": {
-   "tamanho": 1033248,
-   "modificado": "Thu, 12 Nov 2026 11:59:19 GMT",
-   "etag": "\"{30ECDC67-F70A-461A-BC3D-BB32FB169FB3},3pub\"",
-   "sha1": "a975f11876703c892f4949fd946e851816059096",
+   "tamanho": 1878917,
+   "modificado": "Fri, 11 Dec 2026 13:11:24 GMT",
+   "etag": "\"{EAEC1688-EE76-400A-AB86-B9E47BA7F331},3pub\"",
+   "sha1": "40c5b35b75be7fa9ff3c41b624064651e994b460",
    "url": "https://www.caixa.gov.br/Downloads/sinapi-cadernos-tecnicos/SINAPI-CT-PASSEIOS-DE-CONCRETO.pdf",
-   "processado_em": "2026-11-21T01:39:32+00:00"
+   "processado_em": "2026-12-14T15:32:52+00:00"
   },
   "SINAPI-CT-PAVIMENTACOES-DIVERSAS-PARALELEPIPEDOS-E-PEDRAS-POLIEDRICAS.pdf": {
    "tamanho": 482572,
@@ -1017,12 +1017,12 @@
    "processado_em": "2026-11-21T01:41:21+00:00"
   },
   "SINAPI-CT-PINTURA-EM-SUPERFICIES-METALICAS.pdf": {
-   "tamanho": 1733537,
-   "modificado": "Tue, 11 Aug 2026 16:08:35 GMT",
-   "etag": "\"{39C083A8-38AB-414D-ABD8-E4AEEAFBD3AA},3pub\"",
-   "sha1": "fe56df808adc042b24fd222c6ac947ddd9c815ff",
+   "tamanho": 7468755,
+   "modificado": "Fri, 11 Dec 2026 13:12:24 GMT",
+   "etag": "\"{614FAD3C-E47F-403D-AE3D-0FC77A3B9322},3pub\"",
+   "sha1": "c971bfd4ef995c7f8a0ce02ab795a10753e34d32",
    "url": "https://www.caixa.gov.br/Downloads/sinapi-cadernos-tecnicos/SINAPI-CT-PINTURA-EM-SUPERFICIES-METALICAS.pdf",
-   "processado_em": "2026-11-21T01:41:32+00:00"
+   "processado_em": "2026-12-14T15:33:25+00:00"
   },
   "SINAPI-CT-PINTURA-EXTERNA.pdf": {
    "tamanho": 1947826,
@@ -1249,12 +1249,12 @@
    "processado_em": "2026-11-21T01:49:10+00:00"
   },
   "SINAPI-CT-TELHAMENTO-PARA-COBERTURA.pdf": {
-   "tamanho": 2655830,
-   "modificado": "Fri, 10 Jul 2026 18:22:00 GMT",
-   "etag": "\"{36374E14-D63E-4D77-8974-40058DDDD209},8pub\"",
-   "sha1": "ce8f0ed1d051644f8fcd6ee67ea3bb044042b849",
+   "tamanho": 9197303,
+   "modificado": "Fri, 11 Dec 2026 18:45:11 GMT",
+   "etag": "\"{25BD6EDF-4E40-4217-8A95-9FEBF96F4505},3pub\"",
+   "sha1": "65e7265e34952130ae665d3cfb58273d34fea965",
    "url": "https://www.caixa.gov.br/Downloads/sinapi-cadernos-tecnicos/SINAPI-CT-TELHAMENTO-PARA-COBERTURA.pdf",
-   "processado_em": "2026-11-21T01:49:27+00:00"
+   "processado_em": "2026-12-14T15:34:00+00:00"
   },
   "SINAPI-CT-TRANSFORMADORES.pdf": {
    "tamanho": 848807,
@@ -1505,10 +1505,10 @@
   },
   "Caixas Enterradas": {
    "pdf": "SINAPI-CT-CAIXAS-ENTERRADAS.pdf",
-   "assinatura": "875970ad880420e57faadce5f87e277c6d8bd564",
-   "composicoes": 61,
-   "com_texto": 59,
-   "processado_em": "2026-11-21T01:07:32+00:00"
+   "assinatura": "800520ac05acbf7c184485caef16c1f976684afd",
+   "composicoes": 66,
+   "com_texto": 66,
+   "processado_em": "2026-12-14T15:31:06+00:00"
   },
   "Canaletas, Grelhas e Caixas com Grelha para Drenagem": {
    "pdf": "SINAPI-CT-CANALETAS-GRELHAS-E-CAIXAS-COM-GRELHA-PARA-DRENAGEM.pdf",
@@ -1722,10 +1722,10 @@
   },
   "Estacas Broca, Strauss e Escavada com Fluido Estabilizante": {
    "pdf": "SINAPI-CT-ESTACAS-BROCA-STRAUSS-E-ESCAVADA-COM-FLUIDO-ESTABILIZANTE.pdf",
-   "assinatura": "21931ccb9a9bde29e17ad6a99e00f10d16d5a7d3",
-   "composicoes": 15,
-   "com_texto": 15,
-   "processado_em": "2026-11-21T01:18:17+00:00"
+   "assinatura": "a8e9fb25db7d732f98d0fd7507319dbdcdf159c0",
+   "composicoes": 9,
+   "com_texto": 9,
+   "processado_em": "2026-12-14T15:31:17+00:00"
   },
   "Estacas em Hélice Contínua": {
    "pdf": "SINAPI-CT-ESTACAS-EM-HELICE-CONTINUA.pdf",
@@ -1757,10 +1757,10 @@
   },
   "Estacas Raiz": {
    "pdf": "SINAPI-CT-ESTACAS-RAIZ.pdf",
-   "assinatura": "b623c81f7f2b3311505cd24d738bc11a42897428",
+   "assinatura": "02081c43fc404ca9f9e558b0ff7ba2bcdb9cb736",
    "composicoes": 8,
    "com_texto": 8,
-   "processado_em": "2026-11-21T01:19:03+00:00"
+   "processado_em": "2026-12-14T15:31:43+00:00"
   },
   "Estrutura e Trama para Cobertura": {
    "pdf": "SINAPI-CT-ESTRUTURA-E-TRAMA-PARA-COBERTURA.pdf",
@@ -2037,10 +2037,10 @@
   },
   "Instalações Prediais de Água Quente em CPVC": {
    "pdf": "SINAPI-CT-INSTALACOES-PREDIAIS-DE-AGUA-QUENTE-EM-CPVC.pdf",
-   "assinatura": "3a33a0dad7a7bdf8f9793530228218cc157f2e38",
-   "composicoes": 137,
-   "com_texto": 133,
-   "processado_em": "2026-11-21T01:34:27+00:00"
+   "assinatura": "621aff7aff6618fdc7246c161927db749ea90956",
+   "composicoes": 144,
+   "com_texto": 144,
+   "processado_em": "2026-12-14T15:32:34+00:00"
   },
   "Instalações Prediais de Águas Pluviais - Tubos, Conexões, Caixas e Ralos": {
    "pdf": "SINAPI-CT-INSTALACOES-PREDIAIS-DE-AGUAS-PLUVIAIS-TUBOS-CONEXOES-CAIXAS-E-RALOS.pdf",
@@ -2205,10 +2205,10 @@
   },
   "Passeios de Concreto": {
    "pdf": "SINAPI-CT-PASSEIOS-DE-CONCRETO.pdf",
-   "assinatura": "0e48adce45cbee7226e0dc2ea5b0f84ade0a9386",
-   "composicoes": 17,
-   "com_texto": 17,
-   "processado_em": "2026-11-21T01:39:32+00:00"
+   "assinatura": "cf13f8924e64b6ab6e5063813c4e21fb5d1a4953",
+   "composicoes": 29,
+   "com_texto": 29,
+   "processado_em": "2026-12-14T15:32:52+00:00"
   },
   "Pavimentações Diversas - Paralelepípedos e Pedras Poliédricas": {
    "pdf": "SINAPI-CT-PAVIMENTACOES-DIVERSAS-PARALELEPIPEDOS-E-PEDRAS-POLIEDRICAS.pdf",
@@ -2268,10 +2268,10 @@
   },
   "Pintura em Superfícies Metálicas": {
    "pdf": "SINAPI-CT-PINTURA-EM-SUPERFICIES-METALICAS.pdf",
-   "assinatura": "3cad40b49ba7e14cec685d0f13670797390b5378",
-   "composicoes": 47,
-   "com_texto": 47,
-   "processado_em": "2026-11-21T01:41:32+00:00"
+   "assinatura": "bdc4a1ddc9fdf73291662d38c69efd6b3e042295",
+   "composicoes": 70,
+   "com_texto": 70,
+   "processado_em": "2026-12-14T15:33:25+00:00"
   },
   "Pintura Externa": {
    "pdf": "SINAPI-CT-PINTURA-EXTERNA.pdf",
@@ -2474,7 +2474,7 @@
    "assinatura": "d3b0532146789fb84aef49de0f8f39ca529d3f56",
    "composicoes": 50,
    "com_texto": 50,
-   "processado_em": "2026-11-21T01:49:27+00:00"
+   "processado_em": "2026-12-14T15:34:00+00:00"
   },
   "Transformadores": {
    "pdf": "SINAPI-CT-TRANSFORMADORES.pdf",
@@ -2573,8 +2573,15 @@
    "composicoes": 54,
    "com_texto": 54,
    "processado_em": "2026-11-21T01:54:03+00:00"
+  },
+  "Estacas Escavadas Com Fluido Estabilizante": {
+   "pdf": "SINAPI-CT-ESTACAS-ESCAVADAS-SEM-FLUIDO-ESTABILIZANTE.pdf",
+   "assinatura": "8bf88706f2715cd701b07ef495fe23812baf964f",
+   "composicoes": 6,
+   "com_texto": 0,
+   "processado_em": "2026-12-14T15:31:36+00:00"
   }
  },
- "base_sinapi": "2026-10",
- "atualizado_em": "2026-12-07T15:31:07+00:00"
+ "base_sinapi": "2026-11",
+ "atualizado_em": "2026-12-14T15:34:04+00:00"
 }
